@@ -228,4 +228,4 @@ addScores(quizScoresNew, 95);
 console.log("New score added: ", quizScoresNew[3]);
 console.log("After adding 95:", quizScoresNew);
 console.log("Total quizzes:", getScoreCount(quizScoresNew));
-console.log("First score:", getFirstScore(quizScores));
+console.log("First score:", getFirstScore(quizScoresNew));
